@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key><string>EasyWallpapers</string>
+    <key>CFBundleDisplayName</key><string>EasyWallpapers</string>
+    <key>CFBundleIdentifier</key><string>de.sakros.EasyWallpapers</string>
+    <key>CFBundleExecutable</key><string>EasyWallpapers</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>CFBundleDevelopmentRegion</key><string>en</string>
+    <key>CFBundleLocalizations</key>
+    <array>
+        <string>en</string>
+        <string>de</string>
+    </array>
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleURLName</key><string>de.sakros.EasyWallpapers</string>
+            <key>CFBundleURLSchemes</key><array><string>easywallpapers</string></array>
+        </dict>
+    </array>
+    <!-- build.sh writes both versions from VERSION and the commit count. -->
+    <key>CFBundleShortVersionString</key><string>0.0.0</string>
+    <key>CFBundleVersion</key><string>0</string>
+    <key>LSMinimumSystemVersion</key><string>15.0</string>
+    <key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+    <key>LSUIElement</key><true/>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSHumanReadableCopyright</key><string>© 2026 Philipp Schlösser. Licensed under the GNU GPL v3.</string>
+</dict>
+</plist>
