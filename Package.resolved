@@ -1,13 +1,13 @@
 {
-  "originHash" : "90d009dd61488efbf500ef91a06a19e3448f498290cf030c679e6c23b188e39b",
+  "originHash" : "db1428ed2849e088982476d636158ae1262f2c6fc501d8671a51725abee0ae7d",
   "pins" : [
     {
       "identity" : "easykit",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/S4kr0s/EasyKit.git",
       "state" : {
-        "revision" : "be0cae20ed3deaa9edaa73d839f836511f15f373",
-        "version" : "1.0.0"
+        "revision" : "a3461c475742fe61228a06cc0cc61ed8064acd47",
+        "version" : "1.0.1"
       }
     },
     {
