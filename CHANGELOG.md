@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 (unreleased)
+## 0.1.0
 
 - Native macOS desktop wallpaper engine for Apple Silicon (macOS 15+) supporting Metal 3D scenes, static images, looping videos, custom `.metal` shaders and local HTML5/WebGL scenes.
 - Built-in **Deep Space Probe 16K** OLED Metal 3D scene plus **OLED Void Starfield**, **Deep Cosmos Nebula** and **Dark Orbital Horizon** with live parameter tuning.
